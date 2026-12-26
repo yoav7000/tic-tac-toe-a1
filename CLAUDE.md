@@ -33,4 +33,4 @@ Rules for the coding agent in this repo. Read SPEC.md first; it is the source of
 - Don't change SPEC.md acceptance criteria to make code pass.
 
 ## Before you say done
-`./gradlew test` and `./gradlew assembleDebug` pass, and you list what still needs a check on the emulator.
+`./gradlew test` and `./gradlew assembleDebug` pass, `connectedDebugAndroidTest` passes on an emulator (CI runs all three), and you list what still needs a human check on a device.
