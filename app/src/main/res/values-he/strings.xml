@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">איקס עיגול</string>
+
+    <string name="status_turn">התור של %1$s</string>
+    <string name="status_win">ניצחון ל־%1$s!</string>
+    <string name="status_draw">תיקו</string>
+    <string name="play_again">משחק חדש</string>
+
+    <string name="cell_description">שורה %1$d, עמודה %2$d, %3$s</string>
+    <string name="cell_empty">ריק</string>
+    <string name="cell_winning">%1$s, קו מנצח</string>
+    <string name="cell_action_place">סימון %1$s</string>
+</resources>

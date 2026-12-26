@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Only the window theme before Compose draws. All app colours live in ui/theme/Color.kt. -->
+    <style name="Theme.TicTacToe" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

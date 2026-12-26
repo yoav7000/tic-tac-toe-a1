@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tic Tac Toe</string>
+
+    <!-- The marks are game symbols and stay X and O in every language. -->
+    <string name="mark_x" translatable="false">X</string>
+    <string name="mark_o" translatable="false">O</string>
+
+    <!-- %1$s: the mark, X or O -->
+    <string name="status_turn">%1$s\'s turn</string>
+    <string name="status_win">%1$s wins!</string>
+    <string name="status_draw">It\'s a draw</string>
+    <string name="play_again">Play again</string>
+
+    <!-- TalkBack. %1$d row, %2$d column (from 1), %3$s the cell content -->
+    <string name="cell_description">Row %1$d, column %2$d, %3$s</string>
+    <string name="cell_empty">empty</string>
+    <!-- %1$s: the cell description above -->
+    <string name="cell_winning">%1$s, winning line</string>
+    <!-- %1$s: the mark that will be placed -->
+    <string name="cell_action_place">place %1$s</string>
+</resources>
