@@ -16,7 +16,7 @@ From a terminal:
 ```
 ./gradlew assembleDebug   # builds app/build/outputs/apk/debug/app-debug.apk
 ./gradlew test            # unit tests for the game rules
-./gradlew connectedDebugAndroidTest   # plays the app on a running emulator or phone
+./gradlew connectedDebugAndroidTest   # plays the app on a running emulator or phone (also: right-click androidTest › Run in Android Studio)
 ```
 
 ## Try every configuration
@@ -36,7 +36,7 @@ Undo: `night no`, `font_scale 1.0`, `--locales en-US`.
 | Theme: colours light/dark, spacing, shapes | `ui/theme/` |
 | Six-configuration previews | `ui/preview/ThemePreviews.kt` |
 | On-device tests: turns, win, draw, Play again, rotation; screenshots | `app/src/androidTest/.../GameFlowTest.kt`, `ScreenshotTest.kt` |
-| CI: unit tests, APK, emulator run | `.github/workflows/android.yml` |
+| CI: unit tests and the debug APK | `.github/workflows/android.yml` |
 | Strings in English and Hebrew | `res/values/strings.xml`, `res/values-he/strings.xml` |
 
 ## Submission
