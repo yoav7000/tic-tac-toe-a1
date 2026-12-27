@@ -15,7 +15,7 @@ Rules for the coding agent in this repo. Read SPEC.md first; it is the source of
 ## UI rules
 - Colours, type and shapes from `MaterialTheme` only. `Color(0x…)` only in `ui/theme/Color.kt`. Dynamic colour stays off.
 - Spacing from `MaterialTheme.spacing`; no invented dp gaps, no fixed height on anything that holds text.
-- Every user-facing string in `res/values/strings.xml` with its Hebrew in `res/values-he/strings.xml`. Use placeholders, never glue sentences in Kotlin.
+- Every user-facing string in `res/values/strings.xml` with its Hebrew in `res/values-iw/strings.xml`. Use placeholders, never glue sentences in Kotlin.
 - `start`/`end`, never `left`/`right`.
 - Modifier order: size, then `clickable`, then padding. Touch targets at least 48 dp.
 - Each component has `@ThemePreviews` (light, dark, Hebrew, font 200%, 320 dp phone, tablet), wrapped in `TicTacToeTheme` and a `Surface`.

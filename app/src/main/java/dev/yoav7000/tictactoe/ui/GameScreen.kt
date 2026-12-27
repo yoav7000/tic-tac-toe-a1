@@ -4,8 +4,6 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.aspectRatio
-import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -77,9 +75,10 @@ fun GameContent(
                 BoardGrid(
                     board = board,
                     onCellClick = onCellClick,
+                    // At most half the row, so the status and the button keep their space in an almost square window.
                     modifier = Modifier
-                        .fillMaxHeight()
-                        .aspectRatio(1f, matchHeightConstraintsFirst = true),
+                        .weight(1f, fill = false)
+                        .widthIn(max = ContentMaxWidth),
                 )
                 Column(
                     modifier = Modifier

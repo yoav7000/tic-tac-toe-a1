@@ -31,7 +31,7 @@ import org.junit.runner.RunWith
 
 /**
  * Renders the game in the configurations the course checks and saves a PNG of each.
- * The images land in the build's additional test output and are uploaded by CI for a human (or agent) to look at.
+ * Look at the images in app/build/outputs/connected_android_test_additional_output after a local run.
  */
 @RunWith(AndroidJUnit4::class)
 class ScreenshotTest {
