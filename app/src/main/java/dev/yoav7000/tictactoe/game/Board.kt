@@ -77,8 +77,5 @@ data class Board(val cells: List<Mark?> = List(SIZE * SIZE) { null }) {
             }
             return runCatching { Board(cells) }.getOrDefault(Board())
         }
-
-        fun rowOf(index: Int): Int = index / SIZE
-        fun columnOf(index: Int): Int = index % SIZE
     }
 }

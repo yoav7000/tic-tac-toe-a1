@@ -104,12 +104,4 @@ class BoardTest {
         assertEquals(Board(), Board.decode("O........")) // impossible: O moved first
         assertEquals(Board(), Board.decode("X.?......"))
     }
-
-    @Test
-    fun `row and column of an index`() {
-        assertEquals(0, Board.rowOf(2))
-        assertEquals(2, Board.columnOf(2))
-        assertEquals(2, Board.rowOf(7))
-        assertEquals(1, Board.columnOf(7))
-    }
 }

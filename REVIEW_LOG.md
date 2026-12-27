@@ -31,4 +31,11 @@ Format from the course: Generated / Why wrong / Found by / Fix / Rule.
 - **Fix:** `MarkGlyph` draws X and O on a `Canvas` that scales with the cell; TalkBack still hears the mark through the cell's content description.
 - **Rule:** CLAUDE.md, UI rules: no fixed height on anything that holds text; check Font 200% and Small phone previews.
 
+## 5 · No room for "Play again" in an almost square window
+- **Generated:** the landscape layout gave the board the full height and the status column only what was left of the width.
+- **Why wrong:** when the window is only slightly wider than tall (split screen, an unfolded foldable), nothing is left: in 380 × 360 dp the board takes 328 dp of the 348 dp inside the padding, so the status and **Play again** get no width. On a landscape tablet the board also grew past the 600 dp in SPEC.md.
+- **Found by:** a later code review with Claude, working out the widths in `GameContent` for window sizes other than a phone's.
+- **Fix:** board and status share the row by `weight`, and the board stops at `ContentMaxWidth`; `SquareWindowTest` covers it. The same review removed `rowOf` and `columnOf` from `Board.kt`: dead code again (entry 2), used only by their own test.
+- **Rule:** check a layout that switches on `maxWidth > maxHeight` at sizes close to the switch, not only on a phone and a tablet.
+
 <!-- Add your own findings from the emulator check below: rotation, Hebrew, dark, font 200%, TalkBack. -->
