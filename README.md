@@ -37,7 +37,7 @@ Undo: `night no`, `font_scale 1.0`, `--locales en-US`.
 | Six-configuration previews | `ui/preview/ThemePreviews.kt` |
 | On-device tests: turns, win, draw, Play again, rotation; screenshots | `app/src/androidTest/.../GameFlowTest.kt`, `ScreenshotTest.kt` |
 | CI: unit tests and the debug APK | `.github/workflows/android.yml` |
-| Strings in English and Hebrew | `res/values/strings.xml`, `res/values-he/strings.xml` |
+| Strings in English and Hebrew | `res/values/strings.xml`, `res/values-iw/strings.xml` |
 
 ## Submission
 Public repo, tag `a1` on the submitted commit, link on Moodle. See [AI_DECLARATION.md](AI_DECLARATION.md).
